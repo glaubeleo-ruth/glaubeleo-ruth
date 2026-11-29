@@ -1,78 +1,107 @@
-<div align="center">
+<!-- Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1d4ed8&height=220&section=header&text=Jungwoo%20(Leo)%20Suh&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Optimization%20%C3%97%20Machine%20Learning&descSize=20&descAlignY=58&animation=fadeIn" alt="Jungwoo (Leo) Suh — Optimization × Machine Learning" width="100%">
+</p>
 
-## Jungwoo (Leo) Suh
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=1D4ED8&center=true&vCenter=true&width=620&lines=Decisions+under+hard+constraints;LBBD+%C2%B7+ALNS+%C2%B7+rolling-horizon+MILP;Careful+evaluation+of+vision-language+models;Baseline+first.+Verify+everything." alt="Decisions under hard constraints · LBBD · ALNS · rolling-horizon MILP · Careful evaluation of vision-language models · Baseline first. Verify everything.">
+</p>
 
-**Optimization × Machine Learning** · Industrial Engineering × AI Convergence @ Soongsil University · Undergraduate Researcher @ Seoul National University
-
-*I build decision systems under hard constraints, and I count a result only once it beats a fixed baseline and passes verification.*
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://glaubeleo-ruth-github-io.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jungwoo-suh-/)
-
-</div>
+<p align="center">
+  <a href="https://glaubeleo-ruth-github-io.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/jungwoo-suh-/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:candorleo02@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
 ---
 
-### 🏗️ [OGC_2026](https://github.com/glaubeleo-ruth/OGC_2026) — Shipyard block scheduling
-*Optimization Grand Challenge 2026 · team of 2, solver lead*
-
+<!-- About -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/ogc_schedule_dark.gif">
-  <img src="assets/ogc_schedule.gif" alt="Certified-optimal schedule of irregular ship blocks across two bays, played back day by day" width="100%">
+  <img align="right" width="42%" src="assets/ogc_schedule.gif" alt="A certified-optimal shipyard block schedule from my OGC 2026 solver, played back day by day">
 </picture>
 
-**−49% to −99.6%** hidden-set objective, first accepted entry → final · **100%** feasible solutions · proven-optimal on structured instances  
-LBBD matheuristic + ALNS portfolio, with watchdogs so the entry point never crashes, times out, or returns unverified work.  
-`Python` `Gurobi` `OR-Tools CP-SAT`
+## 👋 About me
 
-### 🚐 [ml-milp-ev-fleet-optimization](https://github.com/glaubeleo-ruth/ml-milp-ev-fleet-optimization) — EV shuttle dispatch
-*IIT SURE research program, 2026*
+I solve operational problems with hard constraints end to end, from the data pipeline and prediction model to the optimizer. I compare every result against a baseline and report only numbers that pass verification.
 
-<img src="assets/ev_fleet.gif" alt="Side-by-side playback: MILP dispatch serves 35 trips vs. 27 for the greedy baseline" width="100%">
+- 🎓 Industrial Engineering + AI Convergence @ **Soongsil University** (Feb 2028)
+- 🔬 Undergraduate Researcher @ **IMSI Lab, Seoul National University**
+- 🇺🇸 Former research intern @ **Illinois Institute of Technology** (SURE 2026)
+- 📄 Co-author, **IEEE ICCE 2027**
+- 🔭 Now: imaging-sequence optimization for agile Earth-observation satellites
+- 🧭 Interests: ML for combinatorial optimization · decisions under uncertainty · reliable evaluation of ML and VLMs
 
-**Service rate 35.3% → 64.6%** · **deadhead −74%** · mean of 135 scenarios vs. nearest-available dispatch  
-Rolling-horizon MILP with an ML energy model. The energy model changed no decisions in any scenario, so the gain belongs to the optimizer, and the README says so.  
-`Python` `PuLP` `scikit-learn`
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧠 [Multimodal_project](https://github.com/tangerlyn/Multimodal_project)
-*Qwen3-VL-4B on MMMU · team of 4, lead*
-
-<img src="assets/mmmu_truncation.png" alt="Truncated answers drop from 88 to 47 on MMMU val after H-SFT" width="100%">
-
-**+5.7 pp** from fixing the evaluation setup alone · truncated answers **88 → 47**  
-LoRA trained on the model's own correct solutions.  
-`PyTorch` `LoRA` `vLLM`
-
-</td>
-<td width="50%" valign="top">
-
-### 🛵 [food-delivery-delay-prediction](https://github.com/glaubeleo-ruth/food-delivery-delay-prediction)
-*Imbalanced classification*
-
-<img src="assets/delivery_roc.png" alt="ROC curves: KNN AUC 0.539 vs XGBoost AUC 0.997" width="100%">
-
-A **90%-accuracy KNN had AUC 0.54** and caught almost no delays; XGBoost reached **AUC 0.997**.  
-`Python` `XGBoost`
-
-</td>
-</tr>
-</table>
-
-**Also:** [distribution-center-agv-simulation](https://github.com/glaubeleo-ruth/distribution-center-agv-simulation) — Arena model of AGV fleet size vs. workload that located the bottleneck in packing (avg. queue 16.4)  
-**Currently:** imaging-sequence optimization for agile Earth-observation satellites
+<br clear="right">
 
 ---
 
-### 📄 Publication
+## 💼 Experience
+
+**Undergraduate Researcher** · IMSI Lab, Seoul National University · *Jun 2026 – Present*
+- Controlled study of anatomical guidance in sparse-view X-ray-to-CT reconstruction (Gaussian splatting, 600 CT cases), accepted at IEEE ICCE 2027
+- Three-scale evaluation: whole volume, held-out 30°/60° reprojection, and 1,185 annotated nodules
+
+**Undergraduate Research Intern (SURE), Optimization** · Illinois Institute of Technology · *Jan – Feb 2026*
+- Rolling-horizon MILP dispatcher for an EV shuttle fleet: service rate **35.3% → 64.6%**, deadhead **−74%** vs. nearest-vehicle baseline
+- Trip-level energy model (R² 0.989, MAPE 3.3%) on 9,473 simulated trips; 135-scenario sensitivity analysis
+
+**Team Lead, Distribution Center Simulation** · Soongsil University · *Sep – Dec 2025*
+- Led a 3-person discrete-event simulation (Arena); found the packing bottleneck (avg. queue 16.4) and proposed parallel stations
+
+## 🎓 Education
+
+**Soongsil University** · B.Eng. Industrial Engineering, Double Major in AI Convergence · *Mar 2022 – Feb 2028 (expected)*  
+Coursework: Operations Research · Machine Learning · Multimodal Deep Learning · Simulation Modeling · Algorithms · Data Structures · Linear Algebra · Probability & Statistics
+
+## 📄 Publication
 
 D. Kweon, K. Kim, **J. Suh**, et al., "Anatomical Support in Sparse-View X-ray-to-CT Reconstruction: A Controlled Gaussian Splatting Study," *accepted at IEEE ICCE 2027*.
 
-### 🧰 Toolbox
+## 🚀 Selected projects
 
-**Optimization** &nbsp; ![Gurobi](https://img.shields.io/badge/Gurobi-DD2113?style=flat-square) ![OR-Tools](https://img.shields.io/badge/OR--Tools_CP--SAT-4285F4?style=flat-square&logo=google&logoColor=white) ![PuLP](https://img.shields.io/badge/PuLP-6f42c1?style=flat-square) ![Arena](https://img.shields.io/badge/Arena_Simulation-1f6feb?style=flat-square)  
-**ML** &nbsp; ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![vLLM](https://img.shields.io/badge/vLLM-30A2FF?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square)  
-**Languages** &nbsp; ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+| | Project | Highlight |
+|---|---|---|
+| 🏗️ | [**OGC_2026**](https://github.com/glaubeleo-ruth/OGC_2026) · shipyard scheduling, solver lead | LBBD + ALNS; hidden-set objective −49% to −99.6%, 100% feasible |
+| 🚐 | [**EV fleet dispatch**](https://github.com/glaubeleo-ruth/ml-milp-ev-fleet-optimization) · IIT SURE | Service rate 35.3% → 64.6% over 135 scenarios |
+| 🧠 | [**Qwen3-VL on MMMU**](https://github.com/tangerlyn/Multimodal_project) · team lead | +5.7 pp from evaluation setup; truncated answers 88 → 47 |
+| 🛵 | [**Delivery delay prediction**](https://github.com/glaubeleo-ruth/food-delivery-delay-prediction) | 90%-accuracy KNN had AUC 0.54; XGBoost AUC 0.997 |
+
+---
+
+## 🧰 Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,cpp,r,ts,git,github,vscode,astro,vercel&perline=11" alt="Python, PyTorch, scikit-learn, C++, R, TypeScript, Git, GitHub, VS Code, Astro, Vercel">
+</p>
+
+<p align="center">
+  <b>Optimization</b><br>
+  <img src="https://img.shields.io/badge/Gurobi-DD2113?style=for-the-badge" alt="Gurobi">
+  <img src="https://img.shields.io/badge/OR--Tools_CP--SAT-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="OR-Tools CP-SAT">
+  <img src="https://img.shields.io/badge/MILP-6f42c1?style=for-the-badge" alt="MILP">
+  <img src="https://img.shields.io/badge/PuLP-2a78d6?style=for-the-badge" alt="PuLP">
+  <img src="https://img.shields.io/badge/Arena_Simulation-0f172a?style=for-the-badge" alt="Arena Simulation">
+</p>
+
+<p align="center">
+  <b>Machine learning</b><br>
+  <img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face Transformers">
+  <img src="https://img.shields.io/badge/vLLM-30A2FF?style=for-the-badge" alt="vLLM">
+  <img src="https://img.shields.io/badge/LoRA-8B5CF6?style=for-the-badge" alt="LoRA">
+  <img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge" alt="XGBoost">
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
+</p>
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=glaubeleo-ruth&show_icons=true&hide_rank=true&count_private=true&hide_border=true&title_color=1d4ed8&icon_color=1d4ed8&text_color=64748b&bg_color=00000000" alt="GitHub stats">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=glaubeleo-ruth&layout=compact&hide_border=true&title_color=1d4ed8&text_color=64748b&bg_color=00000000" alt="Top languages">
+</p>
+
+<!-- Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d4ed8,100:0f172a&height=100&section=footer" alt="" width="100%">
+</p>
