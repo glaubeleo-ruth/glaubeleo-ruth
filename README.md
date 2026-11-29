@@ -16,10 +16,7 @@
 ---
 
 <!-- About -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ogc_schedule_dark.gif">
-  <img align="right" width="42%" src="assets/ogc_schedule.gif" alt="A certified-optimal shipyard block schedule from my OGC 2026 solver, played back day by day">
-</picture>
+<img align="right" width="38%" src="assets/route.svg" alt="">
 
 ## 👋 About me
 
