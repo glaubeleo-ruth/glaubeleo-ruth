@@ -16,9 +16,9 @@
 ---
 
 <!-- About -->
-<img align="right" width="38%" src="assets/route.svg" alt="">
-
 ## 👋 About me
+
+<img align="right" width="38%" src="assets/route.svg" alt="">
 
 I solve operational problems with hard constraints end to end, from the data pipeline and prediction model to the optimizer. I compare every result against a baseline and report only numbers that pass verification.
 
