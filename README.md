@@ -61,7 +61,7 @@ D. Kweon, K. Kim, **J. Suh**, et al., "Anatomical Support in Sparse-View X-ray-t
 |---|---|---|
 | 🏗️ | [**OGC_2026**](https://github.com/glaubeleo-ruth/OGC_2026) · shipyard scheduling, solver lead | LBBD + ALNS; hidden-set objective −49% to −99.6%, 100% feasible |
 | 🚐 | [**EV fleet dispatch**](https://github.com/glaubeleo-ruth/ml-milp-ev-fleet-optimization) · IIT SURE | Service rate 35.3% → 64.6% over 135 scenarios |
-| 🧠 | [**Qwen3-VL on MMMU**](https://github.com/tangerlyn/Multimodal_project) · team lead | +5.7 pp from evaluation setup; truncated answers 88 → 47 |
+| 🧠 | [**Qwen3-VL on MMMU**](https://github.com/tangerlyn/Multimodal_project) · team project | +5.7 pp from evaluation setup; truncated answers 88 → 47 |
 | 🛵 | [**Delivery delay prediction**](https://github.com/glaubeleo-ruth/food-delivery-delay-prediction) | 90%-accuracy KNN had AUC 0.54; XGBoost AUC 0.997 |
 
 ---
